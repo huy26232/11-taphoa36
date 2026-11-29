@@ -92,18 +92,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8935001720416",
-      "name": "Chupa Chups Kẹo dẻo Hươu cao cổ cầu vồng",
-      "barcode": "8935001720416",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 10000,
-      "price": 13000,
-      "stock": 40,
-      "unit": "thanh",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_6974936461768",
       "name": "Kẹo marshmallow ovaltine matcha 25gr",
       "barcode": "6974936461768",
@@ -224,18 +212,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8938506170892",
-      "name": "Karo Bánh Tươi Sợi Gà 26G",
-      "barcode": "8938506170892",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 15000,
-      "price": 20000,
-      "stock": 26,
-      "unit": "túi",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8850332241365",
       "name": "Rosy Bánh quy kem chanh",
       "barcode": "8850332241365",
@@ -308,18 +284,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_TM00067",
-      "name": "Nuts Holic Hạt hạnh nhân Hàn Quốc vị mật ong 30gr",
-      "barcode": "TM00067",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 17500,
-      "price": 23500,
-      "stock": 71,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8807354215317",
       "name": "Nuts Holic Hạt hạnh nhân Hàn Quốc vị dâu 30gr",
       "barcode": "8807354215317",
@@ -328,18 +292,6 @@
       "price": 21000,
       "stock": 36,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_TM00069",
-      "name": "Nuts Holic Hạt hạnh nhân Hàn Quốc vị dâu 30gr",
-      "barcode": "TM00069",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 15000,
-      "price": 20000,
-      "stock": 28,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -404,30 +356,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP011413",
-      "name": "Chupa Chups Kẹo dẻo Sour Belt hương trái cây 8.4g",
-      "barcode": "SP011413",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 12500,
-      "price": 16500,
-      "stock": 39,
-      "unit": "combo2",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP011414",
-      "name": "Chupa Chups Kẹo dẻo Sour Belt hương trái cây 8.4g",
-      "barcode": "SP011414",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 15500,
-      "price": 20500,
-      "stock": 40,
-      "unit": "combo10",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936047443949",
       "name": "Hộp quà - Phúc Thanh Yên",
       "barcode": "8936047443949",
@@ -448,30 +376,6 @@
       "price": 13500,
       "stock": 57,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP011411",
-      "name": "Chân gà bà Tuyết",
-      "barcode": "SP011411",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 13500,
-      "price": 18000,
-      "stock": 48,
-      "unit": "combo5",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP011412",
-      "name": "Chân gà bà Tuyết",
-      "barcode": "SP011412",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 13000,
-      "price": 17500,
-      "stock": 44,
-      "unit": "combo10",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -520,18 +424,6 @@
       "price": 6500,
       "stock": 52,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8998866205054",
-      "name": "Sedaap Mì trộn vị gà nướng lá chanh 89gr",
-      "barcode": "8998866205054",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 8500,
-      "price": 11000,
-      "stock": 31,
-      "unit": "túi",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -800,42 +692,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8935001720560",
-      "name": "Chupa Chups Kẹo mút hương hỗn hợp sắc màu",
-      "barcode": "8935001720560",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 4000,
-      "price": 5000,
-      "stock": 27,
-      "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP011417",
-      "name": "Chupa Chups Kẹo mút hương hỗn hợp sắc màu",
-      "barcode": "SP011417",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 3000,
-      "price": 4000,
-      "stock": 75,
-      "unit": "combo2",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP011418",
-      "name": "Chupa Chups Kẹo mút hương hỗn hợp sắc màu",
-      "barcode": "SP011418",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 3000,
-      "price": 4000,
-      "stock": 33,
-      "unit": "combo10",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_TM00058",
       "name": "Chupa Chups Kẹo mút hương hỗn hợp",
       "barcode": "TM00058",
@@ -844,42 +700,6 @@
       "price": 4000,
       "stock": 68,
       "unit": "que",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8935001720553",
-      "name": "Chupa Chups Kẹo mút hương hỗn hợp",
-      "barcode": "8935001720553",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 2500,
-      "price": 3000,
-      "stock": 88,
-      "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP011415",
-      "name": "Chupa Chups Kẹo mút hương hỗn hợp",
-      "barcode": "SP011415",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 2500,
-      "price": 3500,
-      "stock": 34,
-      "unit": "combo2",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP011416",
-      "name": "Chupa Chups Kẹo mút hương hỗn hợp",
-      "barcode": "SP011416",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 4000,
-      "price": 5000,
-      "stock": 48,
-      "unit": "combo10",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -1880,18 +1700,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP000048",
-      "name": "Milo Sữa 3 Trong 1 Dạng Dây (10+1) 22G",
-      "barcode": "SP000048",
-      "category": "Đồ uống & Trà Cà phê",
-      "costPrice": 11500,
-      "price": 15500,
-      "stock": 70,
-      "unit": "dây",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934804044385",
       "name": "Nescafe Cà Phê Hòa Tan 3In1 Vị Rang Đậm 16G",
       "barcode": "8934804044385",
@@ -1904,18 +1712,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8934804051512",
-      "name": "Nescafe Cà Phê Hòa Tan 3In1 Vị Rang Đậm 16G",
-      "barcode": "8934804051512",
-      "category": "Đồ uống & Trà Cà phê",
-      "costPrice": 45500,
-      "price": 60500,
-      "stock": 46,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934804030494",
       "name": "Nescafe Cà Phê Hòa Tan Vị Nguyên Bản 16G",
       "barcode": "8934804030494",
@@ -1924,18 +1720,6 @@
       "price": 56000,
       "stock": 38,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8934804051345",
-      "name": "Nescafe Cà Phê Hòa Tan Vị Nguyên Bản 16G",
-      "barcode": "8934804051345",
-      "category": "Đồ uống & Trà Cà phê",
-      "costPrice": 36000,
-      "price": 48000,
-      "stock": 30,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -2624,18 +2408,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001162",
-      "name": "Nescafe Café Việt Dây 11 Gói X16G Km 1 Gói",
-      "barcode": "SP001162",
-      "category": "Đồ uống & Trà Cà phê",
-      "costPrice": 37000,
-      "price": 49500,
-      "stock": 92,
-      "unit": "dây",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934804031309",
       "name": "Nescafe Cfsd Dây 10X24G Myw",
       "barcode": "8934804031309",
@@ -2644,18 +2416,6 @@
       "price": 54500,
       "stock": 63,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001161",
-      "name": "Nescafe Cfsd Dây 10X24G Myw",
-      "barcode": "SP001161",
-      "category": "Đồ uống & Trà Cà phê",
-      "costPrice": 46500,
-      "price": 62000,
-      "stock": 51,
-      "unit": "dây",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -3231,18 +2991,6 @@
       "costPrice": 13000,
       "price": 17000,
       "stock": 96,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_9555192502630",
-      "name": "Doublemint Kẹo Sing Gum Vị Bạc Hà 58.4G",
-      "barcode": "9555192502630",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 18500,
-      "price": 24500,
-      "stock": 83,
       "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
@@ -3968,18 +3716,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8936036020137",
-      "name": "Custas Bánh Bông Lan Kem Trứng 23.5G",
-      "barcode": "8936036020137",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 11500,
-      "price": 15000,
-      "stock": 84,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936036020403",
       "name": "Chocopie Bánh Socola Nhân Marshmallow 36.3G",
       "barcode": "8936036020403",
@@ -3999,18 +3735,6 @@
       "costPrice": 25500,
       "price": 34000,
       "stock": 73,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8936036020380",
-      "name": "Chocopie Bánh Socola Nhân Marshmallow 36.3G",
-      "barcode": "8936036020380",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 24500,
-      "price": 32500,
-      "stock": 33,
       "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
@@ -4048,18 +3772,6 @@
       "price": 11000,
       "stock": 84,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8936028643177",
-      "name": "Koreno Mì Xào Bulgogi Phô Mai Cay",
-      "barcode": "8936028643177",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 8000,
-      "price": 10500,
-      "stock": 33,
-      "unit": "ly",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -4376,18 +4088,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001135",
-      "name": "Ponnie Hotdog Giòn Ăn Liền Vị Cay 28Gr",
-      "barcode": "SP001135",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 7000,
-      "price": 9000,
-      "stock": 65,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936034877399",
       "name": "Ponnie Hotdog Giòn Ăn Liền Sụn Vị BBQ 20Gr",
       "barcode": "8936034877399",
@@ -4396,18 +4096,6 @@
       "price": 16000,
       "stock": 56,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001136",
-      "name": "Ponnie Hotdog Giòn Ăn Liền Sụn Vị BBQ 20Gr",
-      "barcode": "SP001136",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 9500,
-      "price": 12500,
-      "stock": 45,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -4684,18 +4372,6 @@
       "price": 25000,
       "stock": 83,
       "unit": "túi",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001130",
-      "name": "Cô Ba Đường Sạch 1Kg",
-      "barcode": "SP001130",
-      "category": "Gia vị & Nước chấm",
-      "costPrice": 21000,
-      "price": 28000,
-      "stock": 78,
-      "unit": "lốc",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -5480,18 +5156,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001126",
-      "name": "Bento Snack Mực Vị Cay Ngọt 5G",
-      "barcode": "SP001126",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 7000,
-      "price": 9000,
-      "stock": 98,
-      "unit": "lốc",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8850157401494",
       "name": "Bento Snack Mực Vị Gỏi Larb Cay 18G",
       "barcode": "8850157401494",
@@ -5512,42 +5176,6 @@
       "price": 9500,
       "stock": 26,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001125",
-      "name": "Bento Snack Mực Vị Namprik Thái 5G",
-      "barcode": "SP001125",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 12000,
-      "price": 16000,
-      "stock": 42,
-      "unit": "lốc",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8850157000864",
-      "name": "Bento Snack Mực Vị Cay Nồng 5G",
-      "barcode": "8850157000864",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 12000,
-      "price": 16000,
-      "stock": 27,
-      "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001124",
-      "name": "Bento Snack Mực Vị Cay Nồng 5G",
-      "barcode": "SP001124",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 13500,
-      "price": 18000,
-      "stock": 65,
-      "unit": "lốc",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -5620,18 +5248,6 @@
       "price": 10000,
       "stock": 69,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001127",
-      "name": "Dorkbua Bánh Que Vị Truyền Thống 60G",
-      "barcode": "SP001127",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 13000,
-      "price": 17500,
-      "stock": 60,
-      "unit": "lốc",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -5936,18 +5552,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001109",
-      "name": "Ponnie Hotdog Giòn Ăn Liền Vị Bắp 28Gr",
-      "barcode": "SP001109",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 8000,
-      "price": 10500,
-      "stock": 31,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936017367046",
       "name": "Chin-Su Tương Cà 250Gr",
       "barcode": "8936017367046",
@@ -5996,18 +5600,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001106",
-      "name": "Heo Cao Bồi Xúc Xích Tiệt Trùng Nhân Phô Mai 32Gr",
-      "barcode": "SP001106",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 11000,
-      "price": 14500,
-      "stock": 41,
-      "unit": "túi",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936034877207",
       "name": "Heo Cao Bồi Xúc Xích Tiệt Trùng Nhân Phô Mai Vị Bắp 32Gr",
       "barcode": "8936034877207",
@@ -6016,18 +5608,6 @@
       "price": 12500,
       "stock": 59,
       "unit": "cây",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001105",
-      "name": "Heo Cao Bồi Xúc Xích Tiệt Trùng Nhân Phô Mai Vị Bắp 32Gr",
-      "barcode": "SP001105",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 11500,
-      "price": 15000,
-      "stock": 75,
-      "unit": "túi",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -6044,18 +5624,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001103",
-      "name": "Ponnie Hotdog Giòn Ăn Liền Vị Phô Mai Bắp 20Gr",
-      "barcode": "SP001103",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 10500,
-      "price": 14000,
-      "stock": 55,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936034875357",
       "name": "Ponnie Xúc Xích Tiệt Trùng Thịt Phô Mai 45Gr",
       "barcode": "8936034875357",
@@ -6068,18 +5636,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001102",
-      "name": "Ponnie Xúc Xích Tiệt Trùng Thịt Phô Mai 45Gr",
-      "barcode": "SP001102",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 7000,
-      "price": 9000,
-      "stock": 74,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936034878624",
       "name": "Ponnie Xúc Xích Tiệt Trùng Cay Vị Ớt 120G",
       "barcode": "8936034878624",
@@ -6088,18 +5644,6 @@
       "price": 11500,
       "stock": 20,
       "unit": "cây",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001101",
-      "name": "Ponnie Xúc Xích Tiệt Trùng Cay Vị Ớt 120G",
-      "barcode": "SP001101",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 10500,
-      "price": 14000,
-      "stock": 89,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -6140,18 +5684,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001100",
-      "name": "Omachi Mì Khoai Tây Hương Vị Lẩu Tôm Càng 67G",
-      "barcode": "SP001100",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 95000,
-      "price": 126500,
-      "stock": 44,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936221041794",
       "name": "Omachi Mì Khoai Tây Xốt Bò Hầm 93G",
       "barcode": "8936221041794",
@@ -6160,18 +5692,6 @@
       "price": 8000,
       "stock": 97,
       "unit": "tô",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001099",
-      "name": "Omachi Mì Khoai Tây Xốt Bò Hầm 93G",
-      "barcode": "SP001099",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 92000,
-      "price": 122500,
-      "stock": 46,
-      "unit": "thùng",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -6188,18 +5708,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001098",
-      "name": "Omachi Mì Khoai Tây Sườn Hầm Ngũ Quả 96G",
-      "barcode": "SP001098",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 92500,
-      "price": 123500,
-      "stock": 71,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936221041800",
       "name": "Omachi Mì Khoai Tây Hương Vị Lẩu Tôm Càng 92G",
       "barcode": "8936221041800",
@@ -6208,18 +5716,6 @@
       "price": 7000,
       "stock": 58,
       "unit": "tô",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001097",
-      "name": "Omachi Mì Khoai Tây Hương Vị Lẩu Tôm Càng 92G",
-      "barcode": "SP001097",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 137500,
-      "price": 183500,
-      "stock": 21,
-      "unit": "thùng",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -6244,18 +5740,6 @@
       "price": 11500,
       "stock": 81,
       "unit": "cây",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001069",
-      "name": "Oh Teen Xxtt Vị Lạp Xưởng Nướng Đá Kiểu Đài Loan 40G",
-      "barcode": "SP001069",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 8000,
-      "price": 10500,
-      "stock": 80,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -6416,18 +5900,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001062",
-      "name": "Gấu Đỏ Cháo Thịt Bằm",
-      "barcode": "SP001062",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 130000,
-      "price": 173500,
-      "stock": 26,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934679840327",
       "name": "Gấu Đỏ Mì Gà Sợi Phở",
       "barcode": "8934679840327",
@@ -6436,18 +5908,6 @@
       "price": 10000,
       "stock": 85,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001063",
-      "name": "Gấu Đỏ Mì Gà Sợi Phở",
-      "barcode": "SP001063",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 119500,
-      "price": 159000,
-      "stock": 62,
-      "unit": "thùng",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -6464,18 +5924,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001064",
-      "name": "Gấu Đỏ Mì Tôm Chua Cay",
-      "barcode": "SP001064",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 146500,
-      "price": 195500,
-      "stock": 85,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934679940522",
       "name": "Gấu Đỏ Mì Chay Rau Nấm",
       "barcode": "8934679940522",
@@ -6488,18 +5936,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001065",
-      "name": "Gấu Đỏ Mì Chay Rau Nấm",
-      "barcode": "SP001065",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 106500,
-      "price": 142000,
-      "stock": 61,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934679943325",
       "name": "Gấu Đỏ Mì Tôm Và Gà",
       "barcode": "8934679943325",
@@ -6508,18 +5944,6 @@
       "price": 15000,
       "stock": 95,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001066",
-      "name": "Gấu Đỏ Mì Tôm Và Gà",
-      "barcode": "SP001066",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 134500,
-      "price": 179500,
-      "stock": 86,
-      "unit": "thùng",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -6728,18 +6152,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_SP001067",
-      "name": "Omachi Mì Khoai Tây Hương Vị Lẩu Tôm Càng 80G",
-      "barcode": "SP001067",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 106000,
-      "price": 141000,
-      "stock": 59,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8936221041756",
       "name": "Omachi Mì Khoai Tây Xốt Bò Hầm 81G",
       "barcode": "8936221041756",
@@ -6812,18 +6224,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8858702411790",
-      "name": "Big Roll Rong Biển Cuộn Vị Mực 3G",
-      "barcode": "8858702411790",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 17500,
-      "price": 23500,
-      "stock": 20,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8858702410847",
       "name": "Big Roll Rong Biển Cuộn Vị Cay 3G",
       "barcode": "8858702410847",
@@ -6832,18 +6232,6 @@
       "price": 17000,
       "stock": 27,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8858702411783",
-      "name": "Big Roll Rong Biển Cuộn Vị Cay 3G",
-      "barcode": "8858702411783",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 10500,
-      "price": 14000,
-      "stock": 41,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -6860,18 +6248,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8858702415002",
-      "name": "Big Roll Rong Biển Cuộn Vị BBQ 3G",
-      "barcode": "8858702415002",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 12500,
-      "price": 16500,
-      "stock": 26,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8858702410816",
       "name": "Big Roll Rong Biển Cuộn Vị Truyền Thống 3G",
       "barcode": "8858702410816",
@@ -6880,18 +6256,6 @@
       "price": 12000,
       "stock": 89,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8858702411776",
-      "name": "Big Roll Rong Biển Cuộn Vị Truyền Thống 3G",
-      "barcode": "8858702411776",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 13000,
-      "price": 17500,
-      "stock": 67,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -7060,18 +6424,6 @@
       "price": 14500,
       "stock": 71,
       "unit": "cây",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_SP001068",
-      "name": "Oh Teen Xúc Xích Tiệt Trùng 35G",
-      "barcode": "SP001068",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 7000,
-      "price": 9500,
-      "stock": 38,
-      "unit": "gói",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -7328,18 +6680,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_10019686043623",
-      "name": "Indomie Mì Xào Khô Mi Goreng Vị Sườn",
-      "barcode": "10089686043683",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 133000,
-      "price": 177000,
-      "stock": 75,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_89686010947",
       "name": "Indomie Mì Xào Khô Mi Goreng Vị Đặc Biệt",
       "barcode": "89686010947",
@@ -7348,18 +6688,6 @@
       "price": 11000,
       "stock": 93,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_10089686010944",
-      "name": "Indomie Mì Xào Khô Mi Goreng Vị Đặc Biệt",
-      "barcode": "10089686010944",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 100000,
-      "price": 133000,
-      "stock": 49,
-      "unit": "thùng",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -7376,18 +6704,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_10089686011187",
-      "name": "Indomie Mì Xào Khô Mi Goreng Vị Bò Cay",
-      "barcode": "10089686011187",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 92000,
-      "price": 122500,
-      "stock": 96,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_89686011036",
       "name": "Indomie Mì Xào Khô Mi Goreng Vị Cay Nồng",
       "barcode": "89686011036",
@@ -7396,18 +6712,6 @@
       "price": 9500,
       "stock": 90,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_10089686011033",
-      "name": "Indomie Mì Xào Khô Mi Goreng Vị Cay Nồng",
-      "barcode": "10089686011033",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 104500,
-      "price": 139000,
-      "stock": 65,
-      "unit": "thùng",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -7820,18 +7124,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8000500075708",
-      "name": "Kinder Joy Socola Bé Trai T3 60G",
-      "barcode": "8000500075708",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 23500,
-      "price": 31500,
-      "stock": 94,
-      "unit": "hộp",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_80768258",
       "name": "Kinder Joy Socola Bé Gái T3 60G",
       "barcode": "80768258",
@@ -7840,18 +7132,6 @@
       "price": 45500,
       "stock": 64,
       "unit": "trái",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8000500126325",
-      "name": "Kinder Joy Socola Bé Gái T3 60G",
-      "barcode": "8000500126325",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 18500,
-      "price": 24500,
-      "stock": 79,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -8031,18 +7311,6 @@
       "costPrice": 10000,
       "price": 13000,
       "stock": 60,
-      "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8936135440072",
-      "name": "Karamucho Snack Khoai Tây Rong Biển Cay 44G",
-      "barcode": "8936135440072",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 8500,
-      "price": 11500,
-      "stock": 54,
       "unit": "gói",
       "expiryDays": 180,
       "branchId": "branch_main"
@@ -8780,30 +8048,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8998866631181",
-      "name": "Sedaap Mì Vị Phô Mai Hàn Quốc 86G",
-      "barcode": "8998866631181",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 7000,
-      "price": 9000,
-      "stock": 43,
-      "unit": "túi",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_18998866631188",
-      "name": "Sedaap Mì Vị Phô Mai Hàn Quốc 86G",
-      "barcode": "18998866631188",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 103000,
-      "price": 137000,
-      "stock": 99,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8998866631136",
       "name": "Sedaap Mì Vị Mì Xào 90G",
       "barcode": "8998866631136",
@@ -8812,18 +8056,6 @@
       "price": 9000,
       "stock": 65,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8998866631143",
-      "name": "Sedaap Mì Vị Mì Xào 90G",
-      "barcode": "8998866631143",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 6500,
-      "price": 8500,
-      "stock": 39,
-      "unit": "túi",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -8840,30 +8072,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8998866631167",
-      "name": "Sedaap Mì Vị Gà Cay Hàn Quốc 87G",
-      "barcode": "8998866631167",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 7500,
-      "price": 10000,
-      "stock": 81,
-      "unit": "túi",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_18998866631164",
-      "name": "Sedaap Mì Vị Gà Cay Hàn Quốc 87G",
-      "barcode": "18998866631164",
-      "category": "Thực phẩm ăn liền",
-      "costPrice": 98000,
-      "price": 130500,
-      "stock": 79,
-      "unit": "thùng",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934952007355",
       "name": "Bánh Dorayaki Nhân Socola 150G",
       "barcode": "8934952007355",
@@ -8872,18 +8080,6 @@
       "price": 38000,
       "stock": 59,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8934952007379",
-      "name": "Bánh Dorayaki Nhân Socola 150G",
-      "barcode": "8934952007379",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 19500,
-      "price": 26000,
-      "stock": 41,
-      "unit": "túi",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -8900,18 +8096,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8934952008123",
-      "name": "Bánh Dorayaki Nhân Đậu Đỏ 150Gr",
-      "barcode": "8934952008123",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 10000,
-      "price": 13500,
-      "stock": 64,
-      "unit": "túi",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934952008727",
       "name": "Bánh Dorayaki Nhân Chà Bông Xốt Trứng Muối 150G",
       "barcode": "8934952008727",
@@ -8920,18 +8104,6 @@
       "price": 15500,
       "stock": 89,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8934952008734",
-      "name": "Bánh Dorayaki Nhân Chà Bông Xốt Trứng Muối 150G",
-      "barcode": "8934952008734",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 10500,
-      "price": 14000,
-      "stock": 21,
-      "unit": "túi",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -8948,18 +8120,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8934952008062",
-      "name": "Bánh Dorayaki Nhân Chà Bông Xốt Phô Mai 150Gr",
-      "barcode": "8934952008062",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 13500,
-      "price": 18000,
-      "stock": 51,
-      "unit": "túi",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934952007348",
       "name": "Bánh Dorayaki Nhân Chà Bông Xốt Bơ 150G",
       "barcode": "8934952007348",
@@ -8972,18 +8132,6 @@
       "branchId": "branch_main"
     },
     {
-      "id": "SP_8934952007362",
-      "name": "Bánh Dorayaki Nhân Chà Bông Xốt Bơ 150G",
-      "barcode": "8934952007362",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 14500,
-      "price": 19000,
-      "stock": 69,
-      "unit": "túi",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
       "id": "SP_8934952008079",
       "name": "Bánh Dorayaki Nhân Chà Bông Xốt BBQ 150G",
       "barcode": "8934952008079",
@@ -8992,18 +8140,6 @@
       "price": 21500,
       "stock": 46,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8934952008086",
-      "name": "Bánh Dorayaki Nhân Chà Bông Xốt BBQ 150G",
-      "barcode": "8934952008086",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 11500,
-      "price": 15500,
-      "stock": 87,
-      "unit": "túi",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -9268,18 +8404,6 @@
       "price": 54500,
       "stock": 31,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8996001301777",
-      "name": "Coffee Joy Bánh Quy Vị Cà Phê 156G",
-      "barcode": "8996001301777",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 53500,
-      "price": 71500,
-      "stock": 74,
-      "unit": "hộp",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -9604,18 +8728,6 @@
       "price": 23000,
       "stock": 85,
       "unit": "gói",
-      "expiryDays": 180,
-      "branchId": "branch_main"
-    },
-    {
-      "id": "SP_8996001357422",
-      "name": "Cal Cheese Bánh Xốp Vị Phô Mai Túi 20G",
-      "barcode": "8996001357422",
-      "category": "Bánh kẹo & Ăn vặt",
-      "costPrice": 17500,
-      "price": 23000,
-      "stock": 93,
-      "unit": "túi",
       "expiryDays": 180,
       "branchId": "branch_main"
     },
@@ -10949,6 +10061,52 @@
       "customerPhone": "",
       "debtAmount": 0,
       "createdAt": "2026-11-18T15:28:53.031Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "user_admin",
+      "username": "admin",
+      "passwordHash": "67b97ca6b49bc346d9ef70e33802f79cc8685c0b13612109b117e8fbfcf762c7",
+      "fullName": "Trần Ngọc Lâm - Quản Trị Viên",
+      "email": "lam.tran@uth.edu.vn",
+      "phone": "0901234567",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-11-29T15:21:29.473Z"
+    },
+    {
+      "id": "user_cashier",
+      "username": "thungan",
+      "passwordHash": "059ecd9b4b434987662ef97e43d2208493a7ecfd1ebad921a9ff3eccf40ca658",
+      "fullName": "Nguyễn Thị Thu Ngân (Ca Sáng)",
+      "email": "thungan@taphoa36.vn",
+      "phone": "0912345678",
+      "role": "cashier",
+      "status": "active",
+      "createdAt": "2026-11-29T15:21:29.477Z"
+    },
+    {
+      "id": "user_warehouse",
+      "username": "khohang",
+      "passwordHash": "059ecd9b4b434987662ef97e43d2208493a7ecfd1ebad921a9ff3eccf40ca658",
+      "fullName": "Lê Văn Kho (Quản Lý Tồn Kho)",
+      "email": "khohang@taphoa36.vn",
+      "phone": "0923456789",
+      "role": "warehouse",
+      "status": "active",
+      "createdAt": "2026-11-29T15:21:29.477Z"
+    },
+    {
+      "id": "user_customer_uth",
+      "username": "sinhvien_uth",
+      "passwordHash": "059ecd9b4b434987662ef97e43d2208493a7ecfd1ebad921a9ff3eccf40ca658",
+      "fullName": "Sinh Viên UTH - Khách Hàng Thân Thiết",
+      "email": "sinhvien@uth.edu.vn",
+      "phone": "0934567890",
+      "role": "customer",
+      "status": "active",
+      "createdAt": "2026-11-29T15:21:29.477Z"
     }
   ]
 }

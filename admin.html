@@ -171,10 +171,10 @@
         <div class="flex items-center gap-3">
           
           <!-- Sync / Network Status Pill -->
-          <button type="button" onclick="switchAdminView('view-database'); closeAllNavDropdowns();" id="sync-status-badge" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-300 hover:bg-emerald-100 transition shadow-xs cursor-pointer" title="Bấm để mở Trung tâm Quản trị CSDL SQL Server TapHoa36">
+          <button type="button" onclick="switchAdminView('view-database'); closeAllNavDropdowns();" id="sync-status-badge" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-300 hover:bg-emerald-100 transition shadow-xs cursor-pointer" title="Bấm để mở Trung tâm Quản trị Dữ liệu CSDL">
             <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
             <span class="material-symbols-outlined text-sm text-emerald-700">database</span>
-            <span id="sync-status-text">SQL Server: TapHoa36 (893 SP)</span>
+            <span id="sync-status-text">CSDL Đám Mây: Trực tuyến (893 SP)</span>
           </button>
 
           <!-- Notification Bell -->
@@ -511,7 +511,7 @@
             <span class="material-symbols-outlined text-base">admin_panel_settings</span>
             <span>Phân quyền & ACL</span>
           </button>
-          <!-- 10. Cơ sở dữ liệu SQL Server -->
+          <!-- 10. Trung tâm Dữ liệu CSDL -->
           <button type="button" onclick="switchAdminView('view-database'); closeAllNavDropdowns();" class="nav-btn nav-tab-btn px-3 py-1.5 rounded-xl text-xs font-semibold hover:bg-rose-100/70 transition flex items-center gap-1.5 text-slate-700 hover:text-rose-700" data-view="view-database">
             <span class="material-symbols-outlined text-base text-rose-600">database</span>
             <span>Cơ sở dữ liệu</span>
@@ -2052,7 +2052,7 @@
                 <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                 <span>ONLINE - ĐÃ KẾT NỐI</span>
               </span>
-              <span class="text-xs text-rose-200">SQL Server 2022 (Developer Edition)</span>
+              <span class="text-xs text-rose-200">PostgreSQL Aiven Cloud / Enterprise Edition</span>
             </div>
             <h2 class="text-2xl font-black mt-2 text-white tracking-tight">Trung Tâm Quản Trị Cơ Sở Dữ Liệu TapHoa36</h2>
             <p class="text-xs text-slate-300 mt-1 max-w-2xl">
@@ -2081,7 +2081,7 @@
           <div>
             <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Tổng Sản Phẩm SQL</div>
             <div id="db-kpi-products" class="text-2xl font-black text-slate-800">893</div>
-            <div class="text-[10px] text-emerald-600 font-medium">Bảng dbo.SAN_PHAM</div>
+            <div class="text-[10px] text-emerald-600 font-medium">Bảng Sản Phẩm (products)</div>
           </div>
         </div>
 
@@ -2092,7 +2092,7 @@
           <div>
             <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Ngành Hàng Chuẩn</div>
             <div id="db-kpi-categories" class="text-2xl font-black text-slate-800">15</div>
-            <div class="text-[10px] text-blue-600 font-medium">Bảng dbo.DANH_MUC</div>
+            <div class="text-[10px] text-blue-600 font-medium">Bảng Danh Mục (categories)</div>
           </div>
         </div>
 
@@ -2103,7 +2103,7 @@
           <div>
             <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Đơn Hàng Đã Lưu</div>
             <div id="db-kpi-orders" class="text-2xl font-black text-slate-800">Đang tải...</div>
-            <div class="text-[10px] text-amber-600 font-medium">Bảng dbo.HOA_DON</div>
+            <div class="text-[10px] text-amber-600 font-medium">Bảng Hóa Đơn (orders)</div>
           </div>
         </div>
 
@@ -2114,7 +2114,7 @@
           <div>
             <div class="text-[11px] font-semibold text-slate-500 uppercase tracking-wider">Tài Khoản RBAC</div>
             <div class="text-2xl font-black text-slate-800">6</div>
-            <div class="text-[10px] text-purple-600 font-medium">Bảng dbo.NHAN_VIEN</div>
+            <div class="text-[10px] text-purple-600 font-medium">Bảng Tài Khoản & Nhân Viên (users)</div>
           </div>
         </div>
       </div>
@@ -2125,7 +2125,7 @@
           <div>
             <h3 class="font-bold text-slate-800 text-sm flex items-center gap-2">
               <span class="material-symbols-outlined text-rose-600 text-lg">database</span>
-              <span>Lịch Sử Đơn Hàng Lưu Thực Sự Trong SQL Server (dbo.HOA_DON & dbo.CHI_TIET_HOA_DON)</span>
+              <span>Lịch Sử Hóa Đơn Bán Hàng Lưu Bền Vững Trong CSDL Đám Mây</span>
             </h3>
             <p class="text-xs text-slate-500 mt-0.5">Mọi đơn bán tại POS hoặc Store Online lập tức được đẩy vào SQL Server 2022.</p>
           </div>

@@ -135,16 +135,16 @@
       <!-- Right: Real-time status, Clock, Return to Admin & Cashier Profile -->
       <div class="flex items-center gap-2 flex-shrink-0">
         <!-- Database Badge: Clickable to view details & re-sync -->
-        <button type="button" id="posSqlStatusBadge" onclick="openPosSqlStatusModal()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 text-emerald-800 text-xs font-bold transition shadow-xs cursor-pointer" title="Bấm để xem chi tiết kết nối CSDL SQL Server 2022">
+        <button type="button" id="posSqlStatusBadge" onclick="openPosSqlStatusModal()" class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-emerald-50 hover:bg-emerald-100 border border-emerald-300 text-emerald-800 text-xs font-bold transition shadow-xs cursor-pointer" title="Bấm để xem trạng thái đồng bộ kho hàng">
           <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" id="posSqlDot"></span>
           <span class="material-symbols-outlined text-sm text-emerald-700">database</span>
-          <span id="posSqlStatusText">SQL Server: TapHoa36 (895 SP)</span>
+          <span id="posSqlStatusText">Hệ thống kho: 893 SP</span>
         </button>
 
         <!-- Dedicated Database Sync Button -->
-        <button type="button" id="btnPosSyncDb" onclick="syncPosWithDatabase(true)" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-300 text-xs font-bold transition shadow-xs cursor-pointer" title="Đồng bộ trực tiếp toàn bộ 895 sản phẩm từ CSDL SQL Server TapHoa36">
+        <button type="button" id="btnPosSyncDb" onclick="syncPosWithDatabase(true)" class="flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 border border-rose-300 text-xs font-bold transition shadow-xs cursor-pointer" title="Cập nhật tồn kho 893 sản phẩm mới nhất">
           <span class="material-symbols-outlined text-sm text-rose-600">sync</span>
-          <span class="hidden md:inline">Đồng bộ Database</span>
+          <span class="hidden md:inline">Cập nhật tồn kho</span>
         </button>
 
         <div class="flex items-center gap-1 px-2.5 py-1 rounded-full bg-secondary-container/40 text-on-secondary-container text-xs font-semibold">
@@ -773,7 +773,7 @@
           <span class="material-symbols-outlined text-rose-400 text-2xl">receipt_long</span>
           <div>
             <h3 class="font-bold text-sm text-white">Lịch Sử Hóa Đơn Bán Hàng Tại Quầy</h3>
-            <span class="text-[11px] text-slate-400">Danh sách đơn hàng đồng bộ trực tiếp từ SQL Server (dbo.HOA_DON)</span>
+            <span class="text-[11px] text-slate-400">Danh sách đơn hàng bán lẻ tại quầy POS</span>
           </div>
         </div>
         <button onclick="closePosOrdersModal()" class="text-slate-400 hover:text-white transition">
@@ -830,7 +830,7 @@
           <span class="material-symbols-outlined text-emerald-400 text-2xl">inventory_2</span>
           <div>
             <h3 class="font-bold text-sm text-white">Tra Cứu Tồn Kho Hàng Hóa Thực Tế</h3>
-            <span class="text-[11px] text-slate-400">Dữ liệu thời gian thực từ 895 mặt hàng CSDL SQL Server (dbo.SAN_PHAM)</span>
+            <span class="text-[11px] text-slate-400">Dữ liệu thời gian thực từ 893 mặt hàng tại hệ thống kho</span>
           </div>
         </div>
         <button onclick="closePosInventoryModal()" class="text-slate-400 hover:text-white transition">
@@ -1659,7 +1659,7 @@
         TapHoaCore.export.printK80Receipt({ id: orderId, total: finalTotal });
       }
 
-      showNotification(`Thanh toán thành công ${formatMoney(finalTotal)}! Đã lưu CSDL SQL Server (dbo.HOA_DON) & in hóa đơn K80...`);
+      showNotification(`Thanh toán thành công ${formatMoney(finalTotal)}! Đã hoàn tất thanh toán & in hóa đơn K80...`);
       orderTabs[activeTabIdx].cart = [];
       renderCart();
       renderOrderTabsRow();
@@ -2751,7 +2751,7 @@
         if (connected) {
           showNotification(`🟢 Đã kết nối và đồng bộ ${count} sản phẩm từ CSDL SQL Server (TapHoa36)!`);
         } else {
-          alert('⚠️ Không thể kết nối tới Backend API server (http://localhost:3600).\nVui lòng đảm bảo tệp "server.js" đang chạy!');
+          showNotification('⚠️ Không thể kết nối tới máy chủ dữ liệu. Vui lòng kiểm tra mạng!');
         }
       }
     }

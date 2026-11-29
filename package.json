@@ -1,0 +1,14 @@
+{
+  "name": "taphoa36",
+  "version": "2.0.0",
+  "description": "Hệ thống Bán Lẻ & Siêu Thị Thông Minh Tạp Hóa 36 - Đồ án Lập Trình Web UTH",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/run_cli_tests.js",
+    "verify": "node tests/verify_ui.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1"
+  }
+}

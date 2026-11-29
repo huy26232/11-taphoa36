@@ -14,9 +14,14 @@ const fs = require('fs');
 const path = require('path');
 const url = require('url');
 const { execSync } = require('child_process');
+const crypto = require('crypto');
 
 const PORT = process.env.PORT || 3600;
 const DB_FILE = path.join(__dirname, 'data', 'taphoa36_db.json');
+function hashPassword(pass) {
+  return crypto.createHash('sha256').update(pass + '_taphoa36_uth_salt').digest('hex');
+}
+
 
 // Dữ liệu mẫu ban đầu chuẩn hóa trường UTH
 const INITIAL_DATABASE = {
@@ -581,6 +586,151 @@ const server = http.createServer(async (req, res) => {
     }
     writeDatabase(db);
     sendJSON(res, 200, { success: true, message: 'Đã xóa chi nhánh thành công' });
+    return;
+  }
+
+
+  // =========================================================================
+  // 6b. Auth & User Management Endpoints (Đăng ký, Đăng nhập & Quản lý tài khoản)
+  // =========================================================================
+  if (pathname === '/api/auth/login' && method === 'POST') {
+    try {
+      const body = await parseBody(req);
+      const { username, password } = body;
+      if (!username || !password) {
+        sendJSON(res, 400, { success: false, message: 'Vui lòng nhập tên đăng nhập và mật khẩu' });
+        return;
+      }
+      const db = readDatabase();
+      const users = db.users || [];
+      const hashed = hashPassword(password);
+      const user = users.find(u => u.username === username.trim() && (u.passwordHash === hashed || u.password === password));
+      if (!user) {
+        sendJSON(res, 401, { success: false, message: 'Sai tên đăng nhập hoặc mật khẩu' });
+        return;
+      }
+      if (user.status === 'locked') {
+        sendJSON(res, 403, { success: false, message: 'Tài khoản của bạn đã bị khóa' });
+        return;
+      }
+      const token = 'token_' + Buffer.from(user.username + ':' + Date.now()).toString('base64');
+      const safeUser = { ...user };
+      delete safeUser.passwordHash;
+      delete safeUser.password;
+      sendJSON(res, 200, { success: true, token, user: safeUser });
+      return;
+    } catch (e) {
+      sendJSON(res, 400, { success: false, message: e.message });
+      return;
+    }
+  }
+
+  if (pathname === '/api/auth/register' && method === 'POST') {
+    try {
+      const body = await parseBody(req);
+      const { username, password, fullName, email, phone } = body;
+      if (!username || !password || !fullName) {
+        sendJSON(res, 400, { success: false, message: 'Vui lòng điền đủ Tên đăng nhập, Mật khẩu và Họ tên' });
+        return;
+      }
+      if (username.trim().length < 3) {
+        sendJSON(res, 400, { success: false, message: 'Tên đăng nhập phải có ít nhất 3 ký tự' });
+        return;
+      }
+      const db = readDatabase();
+      db.users = db.users || [];
+      if (db.users.some(u => u.username.toLowerCase() === username.trim().toLowerCase())) {
+        sendJSON(res, 409, { success: false, message: 'Tên đăng nhập đã tồn tại trong hệ thống' });
+        return;
+      }
+      const newUser = {
+        id: 'user_' + Date.now(),
+        username: username.trim(),
+        passwordHash: hashPassword(password),
+        fullName: fullName.trim(),
+        email: email ? email.trim() : '',
+        phone: phone ? phone.trim() : '',
+        role: 'customer',
+        status: 'active',
+        createdAt: new Date().toISOString()
+      };
+      db.users.push(newUser);
+      writeDatabase(db);
+      const safeUser = { ...newUser };
+      delete safeUser.passwordHash;
+      sendJSON(res, 201, { success: true, message: 'Đăng ký tài khoản thành công', user: safeUser });
+      return;
+    } catch (e) {
+      sendJSON(res, 400, { success: false, message: e.message });
+      return;
+    }
+  }
+
+  if (pathname === '/api/users') {
+    const db = readDatabase();
+    db.users = db.users || [];
+    if (method === 'GET') {
+      const safeUsers = db.users.map(u => {
+        const copy = { ...u };
+        delete copy.passwordHash;
+        delete copy.password;
+        return copy;
+      });
+      sendJSON(res, 200, safeUsers);
+      return;
+    }
+    if (method === 'POST') {
+      try {
+        const body = await parseBody(req);
+        const { username, password, fullName, role, email, phone } = body;
+        if (!username || !password || !fullName) {
+          sendJSON(res, 400, { success: false, message: 'Thiếu thông tin tài khoản' });
+          return;
+        }
+        if (db.users.some(u => u.username.toLowerCase() === username.trim().toLowerCase())) {
+          sendJSON(res, 409, { success: false, message: 'Tên tài khoản đã tồn tại' });
+          return;
+        }
+        const newUser = {
+          id: 'user_' + Date.now(),
+          username: username.trim(),
+          passwordHash: hashPassword(password),
+          fullName: fullName.trim(),
+          email: email || '',
+          phone: phone || '',
+          role: role || 'cashier',
+          status: 'active',
+          createdAt: new Date().toISOString()
+        };
+        db.users.push(newUser);
+        writeDatabase(db);
+        const safeUser = { ...newUser };
+        delete safeUser.passwordHash;
+        sendJSON(res, 201, { success: true, user: safeUser });
+        return;
+      } catch (e) {
+        sendJSON(res, 400, { success: false, message: e.message });
+        return;
+      }
+    }
+  }
+
+  if (pathname.startsWith('/api/users/') && method === 'DELETE') {
+    const userId = pathname.replace('/api/users/', '').trim();
+    if (userId === 'user_admin') {
+      sendJSON(res, 403, { success: false, message: 'Không thể xóa tài khoản Quản Trị Viên tối cao' });
+      return;
+    }
+    const db = readDatabase();
+    db.users = db.users || [];
+    const lenBefore = db.users.length;
+    db.users = db.users.filter(u => u.id !== userId);
+    if (db.users.length === lenBefore) {
+      sendJSON(res, 404, { success: false, message: 'Không tìm thấy người dùng cần xóa' });
+      return;
+    }
+    writeDatabase(db);
+    sendJSON(res, 200, { success: true, message: 'Đã xóa người dùng thành công' });
     return;
   }
 

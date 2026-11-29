@@ -17004,7 +17004,7 @@
           soldPercent: 84,
           remainingText: 'Còn 9 vỉ',
           badge: 'Tươi mới',
-          image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuDTp1l23l9XQ3gU09_FwMtByXDCgU-KBTYv6Rai3kDTKWlOxnULl1b9dDryPHJ2B8JH'
+          image: 'https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=400&auto=format&fit=crop&q=80'
         },
         {
           id: 'FS_05',
@@ -17015,7 +17015,7 @@
           soldPercent: 72,
           remainingText: 'Còn 25 lốc',
           badge: 'Giá sốc',
-          image: 'https://lh3.googleusercontent.com/aida-public/AB6AXuBE3l2cqJ_eauCiCzby93ePIzVugG2Avu6Rkk_uCDdN4xsLBY5lB2yFYP92'
+          image: 'https://images.unsplash.com/photo-1622483767028-3f66f32aef97?w=400&auto=format&fit=crop&q=80'
         }
       ];
     },

@@ -552,7 +552,7 @@
           <!-- Flash Item 3: Trứng gà Ba Huân -->
           <article class="bg-surface-container-lowest rounded-xl p-2.5 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow group relative border border-slate-100">
             <div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Trứng gà" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKjXiQefJ3IELYpjYWkh4Jdc5zhZikli7AnucSH2f4M7rP_FOOdEVR2A6b34Ah6tySedkKr39kRIp0VEjLHldavyQHySg3rffLBBqAQW5RvP7aHwuZFPAQJou1ARgQhl3uMkW0OqmKZV2upYReOl5R0lp47tHblp4OIrxwzVqIqPT6bok-A03dnBn_pXxlOkA_u45hcaK7sD00A8JCHuhVYBdbBEmphtNLR7ImTcE"/>
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Trứng gà" src="https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=400&auto=format&fit=crop&q=80"/>
               <span class="absolute top-1.5 left-1.5 bg-primary text-on-primary text-[10px] px-1.5 py-0.5 rounded-full font-bold shadow-xs">-20%</span>
             </div>
             <div class="flex flex-col gap-1">
@@ -580,7 +580,7 @@
           <!-- Flash Item 4: Cải ngọt Đà Lạt -->
           <article class="bg-surface-container-lowest rounded-xl p-2.5 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow group relative border border-slate-100">
             <div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Cải ngọt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCKjXiQefJ3IELYpjYWkh4Jdc5zhZikli7AnucSH2f4M7rP_FOOdEVR2A6b34Ah6tySedkKr39kRIp0VEjLHldavyQHySg3rffLBBqAQW5RvP7aHwuZFPAQJou1ARgQhl3uMkW0OqmKZV2upYReOl5R0lp47tHblp4OIrxwzVqIqPT6bok-A03dnBn_pXxlOkA_u45hcaK7sD00A8JCHuhVYBdbBEmphtNLR7ImTcE"/>
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Cải ngọt" src="https://images.unsplash.com/photo-1540420773420-3366772f4999?w=400&auto=format&fit=crop&q=80"/>
               <span class="absolute top-1.5 left-1.5 bg-primary text-on-primary text-[10px] px-1.5 py-0.5 rounded-full font-bold shadow-xs">-30%</span>
             </div>
             <div class="flex flex-col gap-1">
@@ -608,7 +608,7 @@
           <!-- Flash Item 5: Sữa tươi Vinamilk 1L -->
           <article class="bg-surface-container-lowest rounded-xl p-2.5 flex flex-col justify-between shadow-xs hover:shadow-md transition-shadow group relative border border-slate-100">
             <div class="relative w-full aspect-square rounded-lg overflow-hidden bg-surface-container-low mb-2">
-              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Sữa tươi Vinamilk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXp4-3TA0-pAlWDmVac-FwMtByXDCgU-KBTYv6Rai3kDTKWlOxnULl1b9dDryPHJ2B8JH-O2gJc9sS_cmmpv-MEJZaNVBjGFZ30JDigFXAUQsQN759Y7yJ7FXD-dWdkcy06V7vInG3WLRKlTcSL_knOkkRcB_QWSv8uQgAbm0DzhLqq7DHmci3g8h-qOm97QeUvmSoaS5YUNBIpMWDOCwnJn8pDWmlsgCOQMambgQ"/>
+              <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" alt="Sữa tươi Vinamilk" src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&auto=format&fit=crop&q=80"/>
               <span class="absolute top-1.5 left-1.5 bg-primary text-on-primary text-[10px] px-1.5 py-0.5 rounded-full font-bold shadow-xs">-18%</span>
             </div>
             <div class="flex flex-col gap-1">
@@ -1108,7 +1108,7 @@
   <!-- ========================================================================= -->
   <div id="cartDrawer" class="fixed inset-0 z-50 overflow-hidden pointer-events-none">
     <!-- Backdrop -->
-    <div id="cartDrawerBackdrop" onclick="closeCartDrawer()" class="absolute inset-0 bg-slate-900/60 opacity-0 pointer-events-auto transition-opacity duration-300"></div>
+    <div id="cartDrawerBackdrop" onclick="closeCartDrawer()" class="absolute inset-0 bg-slate-900/60 opacity-0 pointer-events-none transition-opacity duration-300"></div>
     
     <div class="absolute inset-y-0 right-0 max-w-full flex pl-10 pointer-events-none">
       <div id="cartDrawerPanel" class="w-screen max-w-md bg-white pointer-events-auto flex flex-col shadow-2xl transform translate-x-full transition-transform duration-300">
@@ -1690,20 +1690,55 @@
 
       function getProductImage(prod) {
         if (prod.image) return prod.image;
+        if (prod.imageUrl) return prod.imageUrl;
         const name = (prod.name || '').toLowerCase();
-        if (name.includes('rau') || name.includes('cải') || name.includes('cà chua')) {
-          return 'https://lh3.googleusercontent.com/aida-public/AB6AXuCKjXiQefJ3IELYpjYWkh4Jdc5zhZikli7AnucSH2f4M7rP_FOOdEVR2A6b34Ah6tySedkKr39kRIp0VEjLHldavyQHySg3rffLBBqAQW5RvP7aHwuZFPAQJou1ARgQhl3uMkW0OqmKZV2upYReOl5R0lp47tHblp4OIrxwzVqIqPT6bok-A03dnBn_pXxlOkA_u45hcaK7sD00A8JCHuhVYBdbBEmphtNLR7ImTcE';
+        const cat = (prod.category || '').toLowerCase();
+        
+        // Mì gói, phở, miến, cháo ăn liền
+        if (name.includes('mì') || name.includes('omachi') || name.includes('hảo hảo') || name.includes('siukay') || name.includes('koreno') || name.includes('samyang') || name.includes('phở') || name.includes('cháo') || name.includes('miến')) {
+          return 'https://images.unsplash.com/photo-1612927601601-6638404737ce?w=400&auto=format&fit=crop&q=80';
         }
-        if (name.includes('thịt') || name.includes('heo') || name.includes('bò')) {
-          return 'https://lh3.googleusercontent.com/aida-public/AB6AXuCZIi0T2_n6R3UUbQb_R9A_gsD1tD33F4ToROCbi4JRJUsWzwkilrCCc3YvVZOQgnMaL0qQAx-HMxvUZOqFL50OBkdvh0-MoyuvntGoE-K7xmEJG_sx3a2GAHiuvG0ZFUEfYiNT2eb1349zOPhsXkh2IGuJWB9NMxxNTmVEY4RkqxTq58LwF8rAHFTlpJXrfncsTnb7H2jlWaBfR8ac1JTlGT3-kmbkE9JyCOurCII';
+        // Xúc xích, thịt nguội
+        if (name.includes('xúc xích') || name.includes('hotdog') || name.includes('ponnie') || name.includes('heo cao bồi')) {
+          return 'https://images.unsplash.com/photo-1597652511468-5e7c2eef0003?w=400&auto=format&fit=crop&q=80';
         }
-        if (name.includes('dầu') || name.includes('simply')) {
-          return 'https://lh3.googleusercontent.com/aida-public/AB6AXuBXp4-3TA0-pAlWDmVac-FwMtByXDCgU-KBTYv6Rai3kDTKWlOxnULl1b9dDryPHJ2B8JH-O2gJc9sS_cmmpv-MEJZaNVBjGFZ30JDigFXAUQsQN759Y7yJ7FXD-dWdkcy06V7vInG3WLRKlTcSL_knOkkRcB_QWSv8uQgAbm0DzhLqq7DHmci3g8h-qOm97QeUvmSoaS5YUNBIpMWDOCwnJn8pDWmlsgCOQMambgQ';
+        // Snack, khoai tây, bim bim, bánh que
+        if (name.includes('snack') || name.includes('o\'star') || name.includes('lay\'s') || name.includes('poca') || name.includes('swing') || name.includes('dorkbua') || name.includes('bento')) {
+          return 'https://images.unsplash.com/photo-1566478989037-eec170784d0b?w=400&auto=format&fit=crop&q=80';
         }
-        if (name.includes('mì') || name.includes('hảo')) {
-          return 'https://lh3.googleusercontent.com/aida-public/AB6AXuBGIKSaNMAt29m4xsCXliVd1RU9C9bsMUOKKfobW8AbsnPBgOF2VGJpoeEKAG5cFKaa1yg1eQRYoE9n1zc-3xKYw6yx83ZbA5bCCgTi9p7b3sZcgh7P7MDVj5WmeQYc6SQOG3QCj68aH5nTIipcb-zKUnjUatgenpXtOGGWRye7bT7GVehc8tuALIOUa29LAST__NZrHNZPvF-0mjaq4KP0oQQfx-XzJkZmRkb8CaU';
+        // Bánh quy, bánh mềm, chocopie, bông lan, custard
+        if (name.includes('bánh') || name.includes('chocopie') || name.includes('custas') || name.includes('tipo') || name.includes('oreo') || name.includes('karo') || name.includes('c\'est bon')) {
+          return 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=400&auto=format&fit=crop&q=80';
         }
-        return 'https://lh3.googleusercontent.com/aida-public/AB6AXuAMe-PZi16_DoTrfAy-JPTCg7xsZIDTy6xxmWAxcf8mGbIidrwO1lkb-E8GBly8VxJGdYDnDvA7UL_-3Cv8K99deRqCxUcnUMVWgmu6hRJFn-GXJOPNUROFQuzUs1E0h_6vzV5g91e7gw9FS9MmU8-rVKgvgFjlDlDcfr82BL_OunBlpxR-Oecv6d6BU3xu06s62S1vtagzbCtLPgHkpaVtIBPBRYEpRGIlISmqrBY';
+        // Kẹo, kẹo mút, socola, kẹo dẻo
+        if (name.includes('kẹo') || name.includes('chupa chups') || name.includes('alpenliebe') || name.includes('socola') || name.includes('mentos') || name.includes('haribo') || name.includes('dars') || name.includes('kitkat')) {
+          return 'https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=400&auto=format&fit=crop&q=80';
+        }
+        // Cà phê, trà, cacao
+        if (name.includes('cà phê') || name.includes('cafe') || name.includes('nescafe') || name.includes('trung nguyên') || name.includes('g7') || name.includes('trà') || name.includes('cozy') || name.includes('milo')) {
+          return 'https://images.unsplash.com/photo-1559056199-641a0ac8b55e?w=400&auto=format&fit=crop&q=80';
+        }
+        // Sữa tươi, sữa đặc, bơ
+        if (name.includes('sữa') || name.includes('vinamilk') || name.includes('th true') || name.includes('bơ')) {
+          return 'https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400&auto=format&fit=crop&q=80';
+        }
+        // Gia vị, dầu ăn, nước mắm, nước tương, hạt nêm
+        if (name.includes('dầu') || name.includes('nước mắm') || name.includes('nước tương') || name.includes('chin-su') || name.includes('nam ngư') || name.includes('hạt nêm') || name.includes('muối') || name.includes('đường') || name.includes('simply') || name.includes('tường an') || name.includes('cholimex') || name.includes('dh foods')) {
+          return 'https://images.unsplash.com/photo-1472476443507-c7a5948772fc?w=400&auto=format&fit=crop&q=80';
+        }
+        // Gạo, bột, nui
+        if (name.includes('gạo') || name.includes('st25') || name.includes('bột') || name.includes('meizan') || name.includes('nui') || name.includes('safoco')) {
+          return 'https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400&auto=format&fit=crop&q=80';
+        }
+        // Trứng
+        if (name.includes('trứng') || name.includes('ba huân')) {
+          return 'https://images.unsplash.com/photo-1506976785307-8732e854ad03?w=400&auto=format&fit=crop&q=80';
+        }
+        // Hạt, đồ sấy
+        if (name.includes('hạt') || name.includes('hướng dương') || name.includes('sấy')) {
+          return 'https://images.unsplash.com/photo-1536599018102-9f803c140fc1?w=400&auto=format&fit=crop&q=80';
+        }
+        return 'https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&auto=format&fit=crop&q=80';
       }
 
       // =======================================================================
@@ -1816,7 +1851,8 @@
         const panel = document.getElementById('cartDrawerPanel');
         if (drawer && backdrop && panel) {
           drawer.classList.remove('pointer-events-none');
-          backdrop.classList.remove('opacity-0');
+          backdrop.classList.remove('opacity-0', 'pointer-events-none');
+          backdrop.classList.add('pointer-events-auto');
           panel.classList.remove('translate-x-full');
         }
       };
@@ -1827,6 +1863,8 @@
         const panel = document.getElementById('cartDrawerPanel');
         if (drawer && backdrop && panel) {
           backdrop.classList.add('opacity-0');
+          backdrop.classList.remove('pointer-events-auto');
+          backdrop.classList.add('pointer-events-none');
           panel.classList.add('translate-x-full');
           setTimeout(() => {
             drawer.classList.add('pointer-events-none');
